@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja São Benedito</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="shortcut icon" href="carrinho.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>Loja São Benedito</h1>
+        <button onclick="carrinhopng()" >
+            <img src="carrinho.png" alt="icone carrinho" id="carrinhopng"> 
+        </button>
+    </header>
+    <main>
+        <div class="vitrine">
+            <div class="produto">
+                <img src="coxinha.png" alt="coxinha">
+                <h3>Coxinha 4R$</h3>
+                <button class="Comprar" onclick="add(coxinha)">Comprar</button>
+            </div>
+            <div class="produto">
+                <img src="pastel.png" alt="pastel">
+                <h3>Pastel 7R$</h3>
+                <button class="Comprar" onclick="add(pastel)">Comprar</button>
+            </div>
+            <div class="produto">
+                <img src="salsisha.png" alt="enroladinho de salsicha">
+                <h3>enroladinho de salcisha 6R$</h3>
+                <button class="Comprar" onclick="add(enroladinho)">Comprar</button>
+            </div>                              
+        </div>
+            <button id="zapzap" onclick="enviar()">Enviar pedido no whatzap</button>
+    </main>
+    <footer>
+
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
